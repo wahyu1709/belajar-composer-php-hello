@@ -14,3 +14,5 @@ class Customer
         return "Hello $name, My Name is $this->name";
     }
 }
+
+// test kirim
